@@ -7,6 +7,18 @@
 [![Licence MIT-0](https://img.shields.io/badge/licence-MIT--0-blue)](LICENSE)
 [![Miroir du dépôt sur GitHub](https://img.shields.io/badge/miroir-GitHub-181717?logo=github)](https://github.com/TedBarbier/typst-thets)
 
+*Version française ci-dessous.*
+
+An unofficial Typst template for theses, master's theses and project reports
+at the École de technologie supérieure (ÉTS, Montréal), ported from the
+official `thETS` LaTeX template. It is neither produced nor endorsed by ÉTS.
+Documents can be written in French or English:
+`typst init @preview/boreal-thesis-ets:0.1.0` creates both `rapport.typ`
+(French) and `rapport-english.typ` (English). The documentation below is in
+French, as the template mainly targets ÉTS students.
+
+---
+
 Portage en [Typst](https://typst.app) du gabarit LaTeX `thETS` de rédaction de
 thèse, de mémoire et de rapport de projet de l'École de technologie supérieure
 (ÉTS, Montréal).
